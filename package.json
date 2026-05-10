@@ -1,5 +1,5 @@
 {
-  "name": "moncy-portfolio",
+  "name": "muhammed-thariq-portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,6 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@ark-ui/react": "^5.36.2",
     "@gsap/react": "^2.1.1",
     "@react-three/cannon": "^6.6.0",
     "@react-three/drei": "^9.120.4",
@@ -20,6 +21,7 @@
     "@vercel/analytics": "^1.4.1",
     "gsap": "^3.12.7",
     "gsap-trial": "^3.12.7",
+    "lucide-react": "^1.14.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-fast-marquee": "^1.6.5",

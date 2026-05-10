@@ -21,9 +21,9 @@ const Career = () => {
               <h3>20XX</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              As a Creative Developer, I led the development of several
+              high-impact web projects, focusing on performance optimization and
+              immersive user interfaces.
             </p>
           </div>
           <div className="career-info-box">
@@ -35,9 +35,9 @@ const Career = () => {
               <h3>20XX</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              I worked closely with cross-functional teams to design and
+              implement complex features using React and GSAP, ensuring a
+              seamless user experience across all devices.
             </p>
           </div>
           <div className="career-info-box">
@@ -49,9 +49,9 @@ const Career = () => {
               <h3>NOW</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              My role involved bridging the gap between design and development,
+              translating visual concepts into interactive 3D web components
+              using Three.js.
             </p>
           </div>
         </div>
